@@ -1,0 +1,501 @@
+id,date,customer,flavor,size,price,cost,quantity,payment_method,status
+1,2026-01-09,Cliente Regular 2,Pavê,Pequeno (6 fatias),40.77,15.38,1,Pix,Entregue
+2,2026-01-09,Batizado,Baunilha,Festa (20+ fatias),131.32,49.62,1,Pix,Entregue
+3,2026-01-09,Evento Corporativo,Cenoura,Grande (12 fatias),68.55,31.23,1,Pix,Cancelado
+4,2026-01-09,Venda Loja,Red Velvet,Pequeno (6 fatias),45.06,18.75,1,Pix,Entregue
+5,2026-01-10,Encomenda Cliente,Pavê,Médio (8 fatias),63.97,28.86,1,Cartão,Entregue
+6,2026-01-10,Formatura,Pavê,Festa (20+ fatias),192.01,68.47,1,Dinheiro,Entregue
+7,2026-01-11,Casamento,Red Velvet,Festa (20+ fatias),187.8,70.56,1,Pix,Entregue
+8,2026-01-11,Formatura,Baunilha,Grande (12 fatias),82.62,32.95,1,Dinheiro,Entregue
+9,2026-01-11,Encomenda Cliente,Pavê,Médio (8 fatias),60.42,23.05,1,Pix,Cancelado
+10,2026-01-11,Evento Corporativo,Baunilha,Festa (20+ fatias),150.81,57.06,1,Cartão,Entregue
+11,2026-01-12,Encomenda Cliente,Brigadeiro,Festa (20+ fatias),167.31,75.38,1,Dinheiro,Entregue
+12,2026-01-13,Formatura,Cenoura,Médio (8 fatias),47.66,19.48,1,Dinheiro,Entregue
+13,2026-01-14,Formatura,Morango,Festa (20+ fatias),175.61,65.53,1,Pix,Cancelado
+14,2026-01-15,Festa Aniversário,Floresta Negra,Festa (20+ fatias),209.75,79.49,1,Pix,Entregue
+15,2026-01-15,Encomenda Cliente,Pavê,Festa (20+ fatias),171.89,64.39,1,Pix,Entregue
+16,2026-01-15,Cliente Regular 3,Pavê,Grande (12 fatias),113.25,37.6,1,Dinheiro,Entregue
+17,2026-01-15,Encomenda Cliente,Floresta Negra,Médio (8 fatias),68.46,29.31,1,Cartão,Entregue
+18,2026-01-16,Encomenda Cliente,Floresta Negra,Pequeno (6 fatias),53.33,19.45,1,Cartão,Entregue
+19,2026-01-16,Cliente Regular 1,Floresta Negra,Festa (20+ fatias),217.71,75.97,1,Pix,Entregue
+20,2026-01-17,Encomenda Cliente,Cenoura,Festa (20+ fatias),124.1,51.81,1,Pix,Entregue
+21,2026-01-17,Casamento,Floresta Negra,Médio (8 fatias),81.29,33.61,1,Cartão,Entregue
+22,2026-01-17,Cliente Regular 2,Floresta Negra,Pequeno (6 fatias),51.43,18.18,1,Pix,Entregue
+23,2026-01-18,Evento Corporativo,Chocolate,Grande (12 fatias),82.06,33.61,1,Pix,Entregue
+24,2026-01-18,Venda Loja,Pavê,Festa (20+ fatias),192.06,71.47,1,Cartão,Cancelado
+25,2026-01-19,Encomenda Cliente,Chocolate,Grande (12 fatias),87.55,36.39,1,Cartão,Entregue
+26,2026-01-19,Encomenda Cliente,Chocolate,Médio (8 fatias),58.73,22.67,1,Dinheiro,Entregue
+27,2026-01-19,Batizado,Brigadeiro,Pequeno (6 fatias),45.76,16.65,1,Pix,Entregue
+28,2026-01-20,Festa Aniversário,Morango,Pequeno (6 fatias),41.53,13.71,1,Dinheiro,Entregue
+29,2026-01-20,Encomenda Cliente,Floresta Negra,Festa (20+ fatias),183.04,83.81,1,Cartão,Entregue
+30,2026-01-20,Batizado,Baunilha,Grande (12 fatias),84.89,34.37,1,Cartão,Entregue
+31,2026-01-21,Cliente Regular 3,Red Velvet,Festa (20+ fatias),173.62,78.8,1,Dinheiro,Entregue
+32,2026-01-21,Evento Corporativo,Brigadeiro,Pequeno (6 fatias),45.87,17.37,1,Pix,Entregue
+33,2026-01-21,Formatura,Floresta Negra,Médio (8 fatias),81.98,28.28,1,Cartão,Entregue
+34,2026-01-22,Batizado,Brigadeiro,Festa (20+ fatias),171.66,78.33,1,Dinheiro,Entregue
+35,2026-01-22,Casamento,Brigadeiro,Médio (8 fatias),68.95,28.34,1,Pix,Entregue
+36,2026-01-23,Festa Aniversário,Brigadeiro,Grande (12 fatias),104.74,40.48,1,Pix,Entregue
+37,2026-01-23,Formatura,Pavê,Grande (12 fatias),94.71,46.7,1,Dinheiro,Entregue
+38,2026-01-23,Formatura,Floresta Negra,Festa (20+ fatias),210.33,83.81,1,Cartão,Entregue
+39,2026-01-23,Cliente Regular 2,Brigadeiro,Pequeno (6 fatias),40.27,16.4,1,Dinheiro,Entregue
+40,2026-01-23,Formatura,Red Velvet,Festa (20+ fatias),191.18,74.58,1,Cartão,Cancelado
+41,2026-01-24,Casamento,Red Velvet,Grande (12 fatias),104.96,41.27,1,Dinheiro,Entregue
+42,2026-01-24,Formatura,Red Velvet,Pequeno (6 fatias),49.06,18.86,1,Dinheiro,Entregue
+43,2026-01-24,Batizado,Brigadeiro,Grande (12 fatias),115.01,42.26,1,Pix,Entregue
+44,2026-01-24,Encomenda Cliente,Cenoura,Grande (12 fatias),72.91,28.52,1,Cartão,Cancelado
+45,2026-01-25,Cliente Regular 1,Morango,Grande (12 fatias),104.01,38.51,1,Cartão,Entregue
+46,2026-01-25,Cliente Regular 1,Brigadeiro,Pequeno (6 fatias),42.62,16.67,1,Pix,Entregue
+47,2026-01-25,Venda Loja,Morango,Pequeno (6 fatias),41.35,15.12,1,Dinheiro,Entregue
+48,2026-01-26,Batizado,Brigadeiro,Pequeno (6 fatias),43.09,14.93,1,Dinheiro,Cancelado
+49,2026-01-26,Encomenda Cliente,Pavê,Pequeno (6 fatias),36.95,17.06,1,Cartão,Cancelado
+50,2026-01-26,Casamento,Cenoura,Festa (20+ fatias),140.62,49.37,1,Cartão,Entregue
+51,2026-01-26,Batizado,Pavê,Pequeno (6 fatias),43.68,14.4,1,Dinheiro,Entregue
+52,2026-01-26,Festa Aniversário,Pavê,Pequeno (6 fatias),37.92,16.21,1,Dinheiro,Entregue
+53,2026-01-26,Batizado,Floresta Negra,Festa (20+ fatias),198.8,70.65,1,Pix,Entregue
+54,2026-01-26,Encomenda Cliente,Brigadeiro,Pequeno (6 fatias),45.56,18.01,1,Cartão,Cancelado
+55,2026-01-27,Cliente Regular 2,Cenoura,Festa (20+ fatias),131.16,53.92,1,Pix,Entregue
+56,2026-01-27,Festa Aniversário,Baunilha,Pequeno (6 fatias),33.87,13.1,1,Cartão,Entregue
+57,2026-01-27,Casamento,Brigadeiro,Pequeno (6 fatias),43.58,17.64,1,Pix,Cancelado
+58,2026-01-27,Cliente Regular 2,Brigadeiro,Festa (20+ fatias),183.53,79.01,1,Cartão,Entregue
+59,2026-01-27,Cliente Regular 2,Pavê,Pequeno (6 fatias),37.83,16.7,1,Cartão,Cancelado
+60,2026-01-28,Batizado,Chocolate,Grande (12 fatias),77.18,36.18,1,Pix,Cancelado
+61,2026-01-28,Festa Aniversário,Brigadeiro,Grande (12 fatias),115.44,41.33,1,Pix,Entregue
+62,2026-01-29,Evento Corporativo,Brigadeiro,Grande (12 fatias),101.5,43.79,1,Dinheiro,Entregue
+63,2026-01-29,Venda Loja,Floresta Negra,Festa (20+ fatias),206.5,78.01,1,Cartão,Entregue
+64,2026-01-29,Cliente Regular 3,Brigadeiro,Pequeno (6 fatias),39.92,15.19,1,Pix,Cancelado
+65,2026-01-29,Evento Corporativo,Chocolate,Festa (20+ fatias),136.63,60.28,1,Cartão,Entregue
+66,2026-01-29,Encomenda Cliente,Brigadeiro,Pequeno (6 fatias),40.04,15.25,1,Pix,Entregue
+67,2026-01-30,Cliente Regular 1,Brigadeiro,Pequeno (6 fatias),45.97,17.26,1,Dinheiro,Entregue
+68,2026-01-31,Formatura,Pavê,Pequeno (6 fatias),39.26,14.9,1,Dinheiro,Entregue
+69,2026-02-01,Casamento,Baunilha,Médio (8 fatias),54.33,18.96,1,Cartão,Entregue
+70,2026-02-01,Casamento,Floresta Negra,Festa (20+ fatias),189.75,81.03,1,Pix,Entregue
+71,2026-02-01,Venda Loja,Morango,Pequeno (6 fatias),40.07,16.55,1,Pix,Cancelado
+72,2026-02-01,Venda Loja,Pavê,Pequeno (6 fatias),41.81,17.35,1,Cartão,Entregue
+73,2026-02-01,Formatura,Morango,Festa (20+ fatias),159.5,61.32,1,Cartão,Entregue
+74,2026-02-02,Encomenda Cliente,Brigadeiro,Grande (12 fatias),115.1,39.26,1,Pix,Entregue
+75,2026-02-02,Cliente Regular 3,Floresta Negra,Pequeno (6 fatias),52.45,21.03,1,Pix,Entregue
+76,2026-02-02,Cliente Regular 1,Morango,Festa (20+ fatias),148.04,71.45,1,Pix,Entregue
+77,2026-02-03,Formatura,Brigadeiro,Pequeno (6 fatias),45.45,14.76,1,Dinheiro,Entregue
+78,2026-02-03,Casamento,Morango,Pequeno (6 fatias),40.14,14.31,1,Cartão,Entregue
+79,2026-02-03,Formatura,Baunilha,Grande (12 fatias),78.08,30.53,1,Cartão,Entregue
+80,2026-02-03,Encomenda Cliente,Chocolate,Pequeno (6 fatias),35.92,15.47,1,Dinheiro,Entregue
+81,2026-02-04,Cliente Regular 2,Floresta Negra,Pequeno (6 fatias),49.44,20.97,1,Dinheiro,Entregue
+82,2026-02-04,Venda Loja,Red Velvet,Pequeno (6 fatias),43.73,17.69,1,Dinheiro,Cancelado
+83,2026-02-04,Festa Aniversário,Floresta Negra,Médio (8 fatias),70.13,30.82,1,Pix,Cancelado
+84,2026-02-04,Batizado,Cenoura,Festa (20+ fatias),120.72,51.49,1,Pix,Entregue
+85,2026-02-05,Casamento,Pavê,Pequeno (6 fatias),43.21,16.71,1,Dinheiro,Entregue
+86,2026-02-05,Batizado,Brigadeiro,Grande (12 fatias),100.78,46.85,1,Cartão,Entregue
+87,2026-02-05,Encomenda Cliente,Brigadeiro,Grande (12 fatias),115.49,45.71,1,Dinheiro,Entregue
+88,2026-02-05,Batizado,Floresta Negra,Grande (12 fatias),115.1,50.39,1,Dinheiro,Entregue
+89,2026-02-06,Batizado,Pavê,Pequeno (6 fatias),42.92,17.11,1,Dinheiro,Cancelado
+90,2026-02-06,Encomenda Cliente,Brigadeiro,Grande (12 fatias),107.25,40.45,1,Cartão,Entregue
+91,2026-02-06,Cliente Regular 2,Pavê,Médio (8 fatias),70.24,26.95,1,Pix,Entregue
+92,2026-02-06,Festa Aniversário,Chocolate,Grande (12 fatias),78.03,32.26,1,Cartão,Entregue
+93,2026-02-06,Festa Aniversário,Morango,Médio (8 fatias),63.44,26.26,1,Pix,Cancelado
+94,2026-02-07,Venda Loja,Pavê,Médio (8 fatias),70.38,28.89,1,Pix,Entregue
+95,2026-02-07,Cliente Regular 2,Baunilha,Festa (20+ fatias),129.94,62.53,1,Cartão,Entregue
+96,2026-02-07,Evento Corporativo,Red Velvet,Pequeno (6 fatias),40.63,18.16,1,Pix,Entregue
+97,2026-02-08,Cliente Regular 3,Pavê,Festa (20+ fatias),165.9,67.21,1,Dinheiro,Cancelado
+98,2026-02-08,Cliente Regular 2,Red Velvet,Médio (8 fatias),71.9,27.75,1,Cartão,Entregue
+99,2026-02-09,Festa Aniversário,Floresta Negra,Pequeno (6 fatias),45.45,17.69,1,Pix,Entregue
+100,2026-02-10,Formatura,Baunilha,Médio (8 fatias),46.36,19.77,1,Cartão,Cancelado
+101,2026-02-10,Evento Corporativo,Floresta Negra,Médio (8 fatias),77.32,32.5,1,Cartão,Entregue
+102,2026-02-10,Cliente Regular 3,Pavê,Pequeno (6 fatias),37.74,15.78,1,Dinheiro,Entregue
+103,2026-02-11,Formatura,Baunilha,Grande (12 fatias),86.43,33.16,1,Dinheiro,Entregue
+104,2026-02-11,Cliente Regular 2,Pavê,Médio (8 fatias),70.84,28.11,1,Dinheiro,Entregue
+105,2026-02-11,Cliente Regular 3,Chocolate,Pequeno (6 fatias),33.2,12.69,1,Cartão,Entregue
+106,2026-02-11,Batizado,Baunilha,Médio (8 fatias),47.16,21.85,1,Pix,Entregue
+107,2026-02-12,Festa Aniversário,Chocolate,Grande (12 fatias),93.29,34.34,1,Dinheiro,Entregue
+108,2026-02-13,Cliente Regular 1,Chocolate,Médio (8 fatias),53.44,23.59,1,Cartão,Entregue
+109,2026-02-13,Venda Loja,Chocolate,Médio (8 fatias),50.08,23.33,1,Cartão,Entregue
+110,2026-02-13,Casamento,Baunilha,Festa (20+ fatias),147.78,56.19,1,Dinheiro,Entregue
+111,2026-02-13,Formatura,Cenoura,Pequeno (6 fatias),28.81,12.43,1,Dinheiro,Entregue
+112,2026-02-14,Evento Corporativo,Brigadeiro,Festa (20+ fatias),186.7,71.82,1,Pix,Entregue
+113,2026-02-15,Batizado,Baunilha,Grande (12 fatias),74.37,29.01,1,Cartão,Cancelado
+114,2026-02-16,Batizado,Red Velvet,Festa (20+ fatias),191.16,75.12,1,Cartão,Entregue
+115,2026-02-17,Formatura,Baunilha,Pequeno (6 fatias),33.41,11.89,1,Pix,Entregue
+116,2026-02-17,Casamento,Floresta Negra,Grande (12 fatias),117.57,50.76,1,Pix,Entregue
+117,2026-02-17,Cliente Regular 3,Red Velvet,Grande (12 fatias),119.98,46.06,1,Pix,Entregue
+118,2026-02-17,Cliente Regular 2,Baunilha,Pequeno (6 fatias),31.56,13.58,1,Pix,Entregue
+119,2026-02-17,Cliente Regular 2,Chocolate,Grande (12 fatias),83.48,37.18,1,Pix,Entregue
+120,2026-02-17,Cliente Regular 3,Pavê,Grande (12 fatias),96.68,42.08,1,Dinheiro,Entregue
+121,2026-02-18,Cliente Regular 3,Cenoura,Pequeno (6 fatias),32.07,11.6,1,Pix,Cancelado
+122,2026-02-18,Formatura,Cenoura,Festa (20+ fatias),142.34,56.14,1,Cartão,Cancelado
+123,2026-02-18,Cliente Regular 1,Chocolate,Grande (12 fatias),79.57,35.72,1,Pix,Entregue
+124,2026-02-18,Festa Aniversário,Red Velvet,Pequeno (6 fatias),48.33,18.3,1,Pix,Entregue
+125,2026-02-18,Cliente Regular 2,Morango,Pequeno (6 fatias),39.87,14.12,1,Pix,Entregue
+126,2026-02-18,Cliente Regular 3,Red Velvet,Médio (8 fatias),67.36,26.77,1,Cartão,Cancelado
+127,2026-02-19,Festa Aniversário,Baunilha,Pequeno (6 fatias),29.81,13.18,1,Cartão,Entregue
+128,2026-02-19,Evento Corporativo,Pavê,Festa (20+ fatias),179.48,70.96,1,Pix,Entregue
+129,2026-02-19,Evento Corporativo,Baunilha,Grande (12 fatias),73.77,33.43,1,Cartão,Entregue
+130,2026-02-19,Encomenda Cliente,Pavê,Pequeno (6 fatias),39.16,16.4,1,Dinheiro,Entregue
+131,2026-02-19,Festa Aniversário,Pavê,Médio (8 fatias),68.43,24.63,1,Dinheiro,Entregue
+132,2026-02-20,Festa Aniversário,Brigadeiro,Festa (20+ fatias),166.65,72.59,1,Dinheiro,Cancelado
+133,2026-02-20,Evento Corporativo,Red Velvet,Pequeno (6 fatias),48.26,15.94,1,Dinheiro,Entregue
+134,2026-02-20,Batizado,Baunilha,Grande (12 fatias),78.87,31.24,1,Cartão,Entregue
+135,2026-02-21,Evento Corporativo,Pavê,Pequeno (6 fatias),36.17,15.3,1,Cartão,Entregue
+136,2026-02-23,Evento Corporativo,Red Velvet,Pequeno (6 fatias),48.1,16.84,1,Cartão,Entregue
+137,2026-02-23,Venda Loja,Baunilha,Festa (20+ fatias),146.88,52.1,1,Dinheiro,Entregue
+138,2026-02-23,Cliente Regular 3,Baunilha,Médio (8 fatias),48.51,22.29,1,Cartão,Entregue
+139,2026-02-23,Festa Aniversário,Cenoura,Pequeno (6 fatias),28.54,11.02,1,Dinheiro,Entregue
+140,2026-02-24,Casamento,Morango,Festa (20+ fatias),168.14,68.16,1,Pix,Cancelado
+141,2026-02-25,Festa Aniversário,Red Velvet,Grande (12 fatias),108.67,43.66,1,Cartão,Entregue
+142,2026-02-26,Cliente Regular 3,Pavê,Pequeno (6 fatias),40.06,15.24,1,Pix,Entregue
+143,2026-02-26,Venda Loja,Chocolate,Grande (12 fatias),77.8,37.1,1,Dinheiro,Cancelado
+144,2026-02-26,Batizado,Floresta Negra,Festa (20+ fatias),202.17,85.84,1,Dinheiro,Entregue
+145,2026-02-27,Batizado,Cenoura,Grande (12 fatias),74.63,27.38,1,Dinheiro,Entregue
+146,2026-02-27,Cliente Regular 2,Baunilha,Grande (12 fatias),80.07,29.38,1,Dinheiro,Entregue
+147,2026-02-27,Cliente Regular 3,Brigadeiro,Médio (8 fatias),66.27,25.72,1,Pix,Entregue
+148,2026-02-28,Cliente Regular 2,Chocolate,Grande (12 fatias),82.1,34.49,1,Pix,Entregue
+149,2026-02-28,Cliente Regular 3,Pavê,Médio (8 fatias),59.56,27.06,1,Pix,Entregue
+150,2026-03-01,Batizado,Floresta Negra,Médio (8 fatias),78.13,26.89,1,Cartão,Entregue
+151,2026-03-01,Formatura,Red Velvet,Médio (8 fatias),64.31,29.19,1,Cartão,Entregue
+152,2026-03-02,Venda Loja,Chocolate,Grande (12 fatias),79.56,31.57,1,Pix,Entregue
+153,2026-03-02,Festa Aniversário,Cenoura,Médio (8 fatias),43.94,20.85,1,Dinheiro,Cancelado
+154,2026-03-03,Batizado,Chocolate,Grande (12 fatias),78.73,32.95,1,Dinheiro,Entregue
+155,2026-03-03,Cliente Regular 1,Morango,Festa (20+ fatias),157.15,66.82,1,Dinheiro,Entregue
+156,2026-03-03,Encomenda Cliente,Pavê,Festa (20+ fatias),181.22,68.57,1,Pix,Entregue
+157,2026-03-04,Casamento,Red Velvet,Festa (20+ fatias),200.24,81.28,1,Cartão,Cancelado
+158,2026-03-04,Encomenda Cliente,Floresta Negra,Médio (8 fatias),79.52,27.29,1,Pix,Entregue
+159,2026-03-04,Formatura,Brigadeiro,Grande (12 fatias),114.12,44.22,1,Cartão,Entregue
+160,2026-03-04,Festa Aniversário,Pavê,Pequeno (6 fatias),38.18,17.62,1,Dinheiro,Entregue
+161,2026-03-04,Casamento,Baunilha,Médio (8 fatias),53.85,22.15,1,Pix,Entregue
+162,2026-03-04,Encomenda Cliente,Floresta Negra,Grande (12 fatias),117.27,42.98,1,Dinheiro,Entregue
+163,2026-03-05,Cliente Regular 3,Red Velvet,Pequeno (6 fatias),47.62,16.37,1,Pix,Entregue
+164,2026-03-05,Casamento,Morango,Festa (20+ fatias),163.69,70.49,1,Dinheiro,Entregue
+165,2026-03-05,Formatura,Cenoura,Médio (8 fatias),52.23,19.72,1,Pix,Entregue
+166,2026-03-06,Venda Loja,Pavê,Médio (8 fatias),60.08,24.3,1,Cartão,Cancelado
+167,2026-03-06,Cliente Regular 2,Brigadeiro,Pequeno (6 fatias),44.83,16.8,1,Cartão,Entregue
+168,2026-03-06,Venda Loja,Cenoura,Médio (8 fatias),47.32,19.75,1,Dinheiro,Cancelado
+169,2026-03-06,Cliente Regular 2,Floresta Negra,Médio (8 fatias),75.35,28.95,1,Cartão,Cancelado
+170,2026-03-06,Casamento,Chocolate,Festa (20+ fatias),136.31,58.3,1,Pix,Entregue
+171,2026-03-07,Cliente Regular 2,Chocolate,Grande (12 fatias),82.36,35.98,1,Cartão,Entregue
+172,2026-03-07,Cliente Regular 1,Red Velvet,Médio (8 fatias),67.93,26.87,1,Cartão,Entregue
+173,2026-03-07,Festa Aniversário,Brigadeiro,Festa (20+ fatias),191.21,64.14,1,Pix,Entregue
+174,2026-03-08,Cliente Regular 1,Pavê,Médio (8 fatias),68.78,28.51,1,Pix,Entregue
+175,2026-03-08,Venda Loja,Floresta Negra,Festa (20+ fatias),181.46,82.94,1,Pix,Entregue
+176,2026-03-08,Venda Loja,Chocolate,Grande (12 fatias),78.62,32.88,1,Pix,Entregue
+177,2026-03-08,Festa Aniversário,Floresta Negra,Grande (12 fatias),119.91,47.97,1,Cartão,Entregue
+178,2026-03-08,Cliente Regular 2,Baunilha,Festa (20+ fatias),138.06,62.93,1,Dinheiro,Cancelado
+179,2026-03-09,Cliente Regular 2,Pavê,Grande (12 fatias),96.18,43.69,1,Pix,Entregue
+180,2026-03-09,Casamento,Floresta Negra,Médio (8 fatias),72.77,26.57,1,Pix,Cancelado
+181,2026-03-10,Cliente Regular 1,Floresta Negra,Grande (12 fatias),109.8,49.65,1,Pix,Cancelado
+182,2026-03-10,Festa Aniversário,Morango,Pequeno (6 fatias),40.65,15.88,1,Pix,Entregue
+183,2026-03-10,Encomenda Cliente,Morango,Pequeno (6 fatias),40.12,14.69,1,Pix,Cancelado
+184,2026-03-10,Casamento,Chocolate,Médio (8 fatias),59.94,21.3,1,Dinheiro,Cancelado
+185,2026-03-11,Evento Corporativo,Morango,Grande (12 fatias),91.47,35.9,1,Dinheiro,Entregue
+186,2026-03-11,Formatura,Morango,Festa (20+ fatias),156.38,64.99,1,Pix,Entregue
+187,2026-03-11,Batizado,Brigadeiro,Médio (8 fatias),65.08,30.03,1,Pix,Entregue
+188,2026-03-12,Cliente Regular 2,Baunilha,Médio (8 fatias),49.52,21.99,1,Pix,Entregue
+189,2026-03-12,Cliente Regular 2,Red Velvet,Grande (12 fatias),111.1,41.69,1,Pix,Entregue
+190,2026-03-12,Formatura,Morango,Grande (12 fatias),89.76,42.61,1,Dinheiro,Entregue
+191,2026-03-12,Cliente Regular 3,Brigadeiro,Pequeno (6 fatias),42.45,16.25,1,Cartão,Entregue
+192,2026-03-13,Venda Loja,Baunilha,Pequeno (6 fatias),31.35,13.49,1,Pix,Cancelado
+193,2026-03-13,Batizado,Floresta Negra,Festa (20+ fatias),182.95,89.45,1,Cartão,Entregue
+194,2026-03-13,Formatura,Brigadeiro,Festa (20+ fatias),174.4,78.8,1,Cartão,Cancelado
+195,2026-03-13,Evento Corporativo,Morango,Médio (8 fatias),60.03,26.21,1,Dinheiro,Cancelado
+196,2026-03-13,Festa Aniversário,Morango,Grande (12 fatias),88.58,42.13,1,Dinheiro,Entregue
+197,2026-03-13,Venda Loja,Pavê,Pequeno (6 fatias),37.57,17.83,1,Pix,Entregue
+198,2026-03-13,Formatura,Pavê,Pequeno (6 fatias),41.13,16.37,1,Cartão,Entregue
+199,2026-03-14,Batizado,Morango,Grande (12 fatias),86.28,41.46,1,Dinheiro,Entregue
+200,2026-03-14,Batizado,Pavê,Médio (8 fatias),63.92,26.9,1,Pix,Cancelado
+201,2026-03-16,Casamento,Pavê,Grande (12 fatias),99.64,45.23,1,Pix,Entregue
+202,2026-03-16,Cliente Regular 1,Brigadeiro,Pequeno (6 fatias),39.13,16.45,1,Pix,Entregue
+203,2026-03-17,Cliente Regular 3,Red Velvet,Médio (8 fatias),75.06,26.74,1,Pix,Entregue
+204,2026-03-17,Formatura,Morango,Grande (12 fatias),96.17,36.28,1,Pix,Entregue
+205,2026-03-17,Encomenda Cliente,Pavê,Festa (20+ fatias),167.07,63.91,1,Pix,Cancelado
+206,2026-03-17,Festa Aniversário,Floresta Negra,Médio (8 fatias),79.7,33.25,1,Cartão,Entregue
+207,2026-03-17,Casamento,Cenoura,Médio (8 fatias),52.76,19.04,1,Pix,Entregue
+208,2026-03-17,Evento Corporativo,Chocolate,Pequeno (6 fatias),35.04,15.63,1,Dinheiro,Cancelado
+209,2026-03-17,Cliente Regular 1,Red Velvet,Pequeno (6 fatias),43.03,18.44,1,Cartão,Entregue
+210,2026-03-17,Cliente Regular 2,Pavê,Pequeno (6 fatias),39.45,17.53,1,Cartão,Entregue
+211,2026-03-17,Cliente Regular 1,Floresta Negra,Grande (12 fatias),117.61,48.84,1,Dinheiro,Entregue
+212,2026-03-17,Evento Corporativo,Pavê,Pequeno (6 fatias),40.03,17.06,1,Pix,Cancelado
+213,2026-03-17,Cliente Regular 2,Baunilha,Médio (8 fatias),48.94,21.47,1,Pix,Cancelado
+214,2026-03-18,Encomenda Cliente,Red Velvet,Médio (8 fatias),71.43,27.31,1,Dinheiro,Entregue
+215,2026-03-18,Cliente Regular 3,Chocolate,Médio (8 fatias),58.34,22.11,1,Dinheiro,Cancelado
+216,2026-03-18,Batizado,Morango,Grande (12 fatias),91.55,36.98,1,Cartão,Entregue
+217,2026-03-18,Batizado,Red Velvet,Festa (20+ fatias),182.39,82.0,1,Pix,Entregue
+218,2026-03-19,Batizado,Baunilha,Festa (20+ fatias),134.61,61.58,1,Cartão,Entregue
+219,2026-03-19,Batizado,Brigadeiro,Grande (12 fatias),106.63,44.32,1,Cartão,Entregue
+220,2026-03-20,Festa Aniversário,Morango,Festa (20+ fatias),170.29,59.88,1,Cartão,Entregue
+221,2026-03-20,Casamento,Cenoura,Pequeno (6 fatias),28.88,10.95,1,Cartão,Entregue
+222,2026-03-21,Cliente Regular 1,Floresta Negra,Festa (20+ fatias),208.23,80.37,1,Cartão,Entregue
+223,2026-03-21,Cliente Regular 3,Brigadeiro,Festa (20+ fatias),196.44,71.27,1,Cartão,Entregue
+224,2026-03-21,Batizado,Red Velvet,Grande (12 fatias),109.65,49.03,1,Pix,Cancelado
+225,2026-03-21,Venda Loja,Pavê,Médio (8 fatias),68.53,27.33,1,Cartão,Entregue
+226,2026-03-21,Cliente Regular 3,Red Velvet,Festa (20+ fatias),192.3,84.26,1,Cartão,Entregue
+227,2026-03-21,Batizado,Pavê,Pequeno (6 fatias),41.41,15.52,1,Pix,Entregue
+228,2026-03-21,Cliente Regular 1,Morango,Grande (12 fatias),90.96,40.03,1,Pix,Entregue
+229,2026-03-22,Encomenda Cliente,Pavê,Festa (20+ fatias),169.27,72.69,1,Cartão,Entregue
+230,2026-03-22,Batizado,Morango,Pequeno (6 fatias),39.83,14.21,1,Dinheiro,Cancelado
+231,2026-03-23,Cliente Regular 1,Cenoura,Médio (8 fatias),44.16,18.39,1,Pix,Entregue
+232,2026-03-24,Formatura,Morango,Pequeno (6 fatias),41.63,13.9,1,Cartão,Entregue
+233,2026-03-25,Venda Loja,Brigadeiro,Médio (8 fatias),65.57,28.19,1,Dinheiro,Cancelado
+234,2026-03-25,Festa Aniversário,Cenoura,Pequeno (6 fatias),29.51,13.01,1,Dinheiro,Entregue
+235,2026-03-25,Venda Loja,Brigadeiro,Médio (8 fatias),73.12,23.86,1,Cartão,Cancelado
+236,2026-03-26,Venda Loja,Baunilha,Grande (12 fatias),79.27,33.13,1,Cartão,Entregue
+237,2026-03-26,Venda Loja,Morango,Festa (20+ fatias),150.17,57.8,1,Dinheiro,Entregue
+238,2026-03-26,Cliente Regular 1,Pavê,Médio (8 fatias),68.08,27.89,1,Cartão,Entregue
+239,2026-03-27,Evento Corporativo,Morango,Festa (20+ fatias),160.49,57.39,1,Cartão,Entregue
+240,2026-03-28,Casamento,Morango,Médio (8 fatias),57.88,22.49,1,Pix,Entregue
+241,2026-03-28,Venda Loja,Cenoura,Festa (20+ fatias),141.8,49.43,1,Cartão,Cancelado
+242,2026-03-28,Cliente Regular 3,Chocolate,Grande (12 fatias),88.28,30.28,1,Dinheiro,Entregue
+243,2026-03-29,Evento Corporativo,Pavê,Médio (8 fatias),67.42,28.75,1,Cartão,Entregue
+244,2026-03-30,Cliente Regular 3,Baunilha,Grande (12 fatias),81.83,29.75,1,Dinheiro,Entregue
+245,2026-03-30,Batizado,Morango,Festa (20+ fatias),155.96,67.23,1,Pix,Cancelado
+246,2026-03-30,Batizado,Cenoura,Médio (8 fatias),51.58,17.19,1,Pix,Cancelado
+247,2026-03-30,Batizado,Red Velvet,Pequeno (6 fatias),41.51,19.48,1,Cartão,Entregue
+248,2026-03-30,Cliente Regular 3,Morango,Médio (8 fatias),64.25,23.65,1,Cartão,Entregue
+249,2026-03-30,Formatura,Brigadeiro,Pequeno (6 fatias),41.54,14.93,1,Dinheiro,Cancelado
+250,2026-04-01,Batizado,Floresta Negra,Festa (20+ fatias),182.31,79.25,1,Pix,Entregue
+251,2026-04-02,Cliente Regular 1,Floresta Negra,Grande (12 fatias),125.9,48.94,1,Dinheiro,Entregue
+252,2026-04-03,Formatura,Red Velvet,Pequeno (6 fatias),49.45,19.96,1,Dinheiro,Entregue
+253,2026-04-03,Evento Corporativo,Chocolate,Grande (12 fatias),79.56,30.9,1,Cartão,Entregue
+254,2026-04-03,Casamento,Red Velvet,Festa (20+ fatias),204.05,83.73,1,Pix,Entregue
+255,2026-04-04,Cliente Regular 2,Morango,Grande (12 fatias),88.89,38.35,1,Cartão,Entregue
+256,2026-04-04,Cliente Regular 1,Cenoura,Pequeno (6 fatias),32.87,11.89,1,Cartão,Cancelado
+257,2026-04-05,Encomenda Cliente,Floresta Negra,Festa (20+ fatias),189.9,76.92,1,Pix,Entregue
+258,2026-04-05,Evento Corporativo,Baunilha,Pequeno (6 fatias),32.74,14.2,1,Dinheiro,Entregue
+259,2026-04-05,Cliente Regular 2,Cenoura,Pequeno (6 fatias),30.56,11.84,1,Cartão,Entregue
+260,2026-04-06,Evento Corporativo,Cenoura,Pequeno (6 fatias),29.63,12.12,1,Dinheiro,Entregue
+261,2026-04-06,Batizado,Pavê,Médio (8 fatias),62.65,26.64,1,Cartão,Entregue
+262,2026-04-06,Festa Aniversário,Cenoura,Grande (12 fatias),82.29,30.16,1,Pix,Entregue
+263,2026-04-07,Formatura,Pavê,Pequeno (6 fatias),43.59,17.52,1,Dinheiro,Entregue
+264,2026-04-08,Cliente Regular 3,Brigadeiro,Pequeno (6 fatias),45.71,17.52,1,Cartão,Entregue
+265,2026-04-08,Festa Aniversário,Floresta Negra,Festa (20+ fatias),192.0,73.68,1,Cartão,Entregue
+266,2026-04-08,Venda Loja,Cenoura,Médio (8 fatias),51.43,17.49,1,Pix,Entregue
+267,2026-04-09,Formatura,Floresta Negra,Festa (20+ fatias),201.2,77.77,1,Pix,Entregue
+268,2026-04-09,Casamento,Red Velvet,Pequeno (6 fatias),48.12,16.17,1,Cartão,Entregue
+269,2026-04-09,Evento Corporativo,Chocolate,Grande (12 fatias),87.95,34.87,1,Dinheiro,Entregue
+270,2026-04-10,Encomenda Cliente,Cenoura,Festa (20+ fatias),139.61,49.83,1,Dinheiro,Entregue
+271,2026-04-10,Casamento,Cenoura,Pequeno (6 fatias),32.49,12.59,1,Cartão,Entregue
+272,2026-04-11,Formatura,Floresta Negra,Médio (8 fatias),72.32,28.37,1,Pix,Cancelado
+273,2026-04-11,Venda Loja,Red Velvet,Grande (12 fatias),106.91,48.21,1,Pix,Entregue
+274,2026-04-11,Encomenda Cliente,Brigadeiro,Grande (12 fatias),102.28,41.1,1,Cartão,Entregue
+275,2026-04-12,Venda Loja,Morango,Pequeno (6 fatias),38.41,15.52,1,Cartão,Entregue
+276,2026-04-12,Encomenda Cliente,Pavê,Médio (8 fatias),62.79,25.22,1,Dinheiro,Entregue
+277,2026-04-13,Casamento,Red Velvet,Grande (12 fatias),120.26,45.56,1,Pix,Entregue
+278,2026-04-13,Festa Aniversário,Morango,Grande (12 fatias),88.16,38.44,1,Dinheiro,Cancelado
+279,2026-04-13,Cliente Regular 2,Chocolate,Pequeno (6 fatias),38.12,14.59,1,Dinheiro,Entregue
+280,2026-04-14,Cliente Regular 2,Morango,Médio (8 fatias),62.49,21.05,1,Cartão,Entregue
+281,2026-04-14,Batizado,Red Velvet,Pequeno (6 fatias),46.24,19.95,1,Pix,Entregue
+282,2026-04-15,Formatura,Chocolate,Pequeno (6 fatias),35.36,12.29,1,Cartão,Entregue
+283,2026-04-16,Formatura,Pavê,Pequeno (6 fatias),42.51,16.7,1,Dinheiro,Entregue
+284,2026-04-16,Encomenda Cliente,Baunilha,Médio (8 fatias),46.92,20.13,1,Pix,Entregue
+285,2026-04-16,Cliente Regular 3,Floresta Negra,Pequeno (6 fatias),54.59,19.79,1,Dinheiro,Entregue
+286,2026-04-16,Cliente Regular 1,Pavê,Pequeno (6 fatias),36.75,15.52,1,Cartão,Entregue
+287,2026-04-16,Festa Aniversário,Chocolate,Pequeno (6 fatias),32.08,15.21,1,Cartão,Entregue
+288,2026-04-16,Encomenda Cliente,Baunilha,Pequeno (6 fatias),30.15,13.98,1,Cartão,Entregue
+289,2026-04-17,Cliente Regular 2,Pavê,Pequeno (6 fatias),41.48,15.12,1,Cartão,Cancelado
+290,2026-04-18,Cliente Regular 3,Chocolate,Médio (8 fatias),49.67,20.39,1,Dinheiro,Entregue
+291,2026-04-20,Festa Aniversário,Baunilha,Grande (12 fatias),81.02,32.53,1,Pix,Cancelado
+292,2026-04-20,Festa Aniversário,Red Velvet,Festa (20+ fatias),201.04,79.6,1,Dinheiro,Cancelado
+293,2026-04-21,Cliente Regular 2,Red Velvet,Pequeno (6 fatias),44.43,19.52,1,Pix,Cancelado
+294,2026-04-21,Cliente Regular 1,Floresta Negra,Grande (12 fatias),123.22,51.4,1,Pix,Entregue
+295,2026-04-21,Formatura,Cenoura,Grande (12 fatias),81.62,29.49,1,Cartão,Cancelado
+296,2026-04-21,Batizado,Floresta Negra,Pequeno (6 fatias),47.95,18.73,1,Dinheiro,Entregue
+297,2026-04-21,Evento Corporativo,Pavê,Médio (8 fatias),67.75,26.87,1,Cartão,Entregue
+298,2026-04-21,Cliente Regular 2,Red Velvet,Grande (12 fatias),101.01,48.87,1,Pix,Entregue
+299,2026-04-22,Festa Aniversário,Pavê,Pequeno (6 fatias),36.7,15.72,1,Cartão,Cancelado
+300,2026-04-22,Cliente Regular 1,Floresta Negra,Pequeno (6 fatias),45.9,20.27,1,Cartão,Cancelado
+301,2026-04-23,Cliente Regular 1,Red Velvet,Festa (20+ fatias),182.09,73.87,1,Dinheiro,Cancelado
+302,2026-04-23,Evento Corporativo,Cenoura,Médio (8 fatias),44.83,18.09,1,Pix,Entregue
+303,2026-04-23,Festa Aniversário,Morango,Pequeno (6 fatias),37.5,14.9,1,Pix,Entregue
+304,2026-04-24,Encomenda Cliente,Red Velvet,Grande (12 fatias),114.86,43.95,1,Cartão,Entregue
+305,2026-04-24,Festa Aniversário,Brigadeiro,Pequeno (6 fatias),40.36,18.69,1,Pix,Cancelado
+306,2026-04-24,Casamento,Floresta Negra,Grande (12 fatias),116.03,51.79,1,Cartão,Cancelado
+307,2026-04-26,Cliente Regular 3,Morango,Grande (12 fatias),96.96,39.86,1,Pix,Entregue
+308,2026-04-26,Cliente Regular 3,Morango,Festa (20+ fatias),153.33,67.12,1,Pix,Cancelado
+309,2026-04-27,Evento Corporativo,Cenoura,Grande (12 fatias),71.7,32.14,1,Pix,Entregue
+310,2026-04-27,Formatura,Cenoura,Médio (8 fatias),43.46,20.29,1,Cartão,Entregue
+311,2026-04-27,Cliente Regular 2,Brigadeiro,Grande (12 fatias),111.7,45.1,1,Pix,Entregue
+312,2026-04-27,Encomenda Cliente,Morango,Grande (12 fatias),90.3,34.71,1,Pix,Entregue
+313,2026-04-27,Batizado,Baunilha,Festa (20+ fatias),139.42,54.61,1,Cartão,Entregue
+314,2026-04-27,Formatura,Chocolate,Grande (12 fatias),86.59,37.52,1,Dinheiro,Entregue
+315,2026-04-27,Batizado,Red Velvet,Médio (8 fatias),63.62,31.39,1,Cartão,Entregue
+316,2026-04-27,Cliente Regular 2,Red Velvet,Festa (20+ fatias),171.4,71.42,1,Cartão,Cancelado
+317,2026-04-28,Cliente Regular 3,Cenoura,Festa (20+ fatias),127.17,55.54,1,Cartão,Cancelado
+318,2026-04-28,Cliente Regular 1,Morango,Grande (12 fatias),94.67,36.06,1,Dinheiro,Entregue
+319,2026-04-29,Venda Loja,Morango,Grande (12 fatias),92.02,40.7,1,Cartão,Entregue
+320,2026-04-29,Cliente Regular 2,Red Velvet,Festa (20+ fatias),187.65,79.74,1,Pix,Entregue
+321,2026-04-30,Cliente Regular 2,Pavê,Pequeno (6 fatias),36.18,15.37,1,Dinheiro,Entregue
+322,2026-05-01,Formatura,Cenoura,Médio (8 fatias),44.74,19.49,1,Pix,Entregue
+323,2026-05-01,Festa Aniversário,Floresta Negra,Médio (8 fatias),77.11,29.49,1,Dinheiro,Cancelado
+324,2026-05-02,Batizado,Cenoura,Festa (20+ fatias),128.17,45.56,1,Dinheiro,Entregue
+325,2026-05-02,Batizado,Pavê,Pequeno (6 fatias),36.81,17.49,1,Dinheiro,Entregue
+326,2026-05-03,Casamento,Red Velvet,Médio (8 fatias),64.6,29.19,1,Pix,Cancelado
+327,2026-05-03,Batizado,Red Velvet,Festa (20+ fatias),185.92,68.67,1,Pix,Entregue
+328,2026-05-04,Batizado,Morango,Grande (12 fatias),96.71,39.64,1,Pix,Entregue
+329,2026-05-05,Cliente Regular 2,Cenoura,Grande (12 fatias),70.25,31.45,1,Cartão,Entregue
+330,2026-05-05,Batizado,Floresta Negra,Médio (8 fatias),73.26,27.64,1,Cartão,Cancelado
+331,2026-05-05,Casamento,Morango,Médio (8 fatias),57.47,22.12,1,Pix,Cancelado
+332,2026-05-06,Cliente Regular 1,Chocolate,Grande (12 fatias),84.74,31.41,1,Pix,Cancelado
+333,2026-05-06,Casamento,Brigadeiro,Festa (20+ fatias),176.96,78.12,1,Pix,Entregue
+334,2026-05-06,Encomenda Cliente,Baunilha,Pequeno (6 fatias),30.67,12.08,1,Cartão,Entregue
+335,2026-05-06,Batizado,Morango,Festa (20+ fatias),167.76,68.25,1,Cartão,Cancelado
+336,2026-05-06,Venda Loja,Baunilha,Pequeno (6 fatias),33.76,13.83,1,Pix,Cancelado
+337,2026-05-07,Formatura,Chocolate,Festa (20+ fatias),141.56,58.88,1,Cartão,Entregue
+338,2026-05-07,Casamento,Pavê,Pequeno (6 fatias),38.1,17.45,1,Dinheiro,Entregue
+339,2026-05-08,Encomenda Cliente,Baunilha,Médio (8 fatias),53.11,20.44,1,Pix,Cancelado
+340,2026-05-08,Batizado,Floresta Negra,Médio (8 fatias),69.59,27.8,1,Dinheiro,Entregue
+341,2026-05-09,Batizado,Red Velvet,Grande (12 fatias),110.85,42.06,1,Cartão,Entregue
+342,2026-05-10,Formatura,Pavê,Grande (12 fatias),115.2,43.88,1,Dinheiro,Entregue
+343,2026-05-10,Venda Loja,Floresta Negra,Pequeno (6 fatias),53.67,18.13,1,Dinheiro,Entregue
+344,2026-05-10,Encomenda Cliente,Morango,Grande (12 fatias),99.97,39.67,1,Pix,Entregue
+345,2026-05-11,Evento Corporativo,Pavê,Festa (20+ fatias),178.27,74.41,1,Dinheiro,Entregue
+346,2026-05-12,Casamento,Pavê,Grande (12 fatias),114.46,40.19,1,Dinheiro,Entregue
+347,2026-05-13,Cliente Regular 2,Brigadeiro,Grande (12 fatias),111.21,40.93,1,Pix,Entregue
+348,2026-05-13,Cliente Regular 3,Brigadeiro,Grande (12 fatias),111.9,40.3,1,Cartão,Entregue
+349,2026-05-13,Cliente Regular 1,Brigadeiro,Grande (12 fatias),95.46,43.32,1,Pix,Entregue
+350,2026-05-13,Casamento,Baunilha,Médio (8 fatias),49.57,22.46,1,Pix,Entregue
+351,2026-05-14,Festa Aniversário,Morango,Grande (12 fatias),102.11,41.58,1,Dinheiro,Entregue
+352,2026-05-14,Cliente Regular 3,Pavê,Pequeno (6 fatias),41.32,16.6,1,Dinheiro,Entregue
+353,2026-05-15,Evento Corporativo,Pavê,Médio (8 fatias),67.02,27.32,1,Dinheiro,Entregue
+354,2026-05-16,Festa Aniversário,Brigadeiro,Pequeno (6 fatias),42.79,16.88,1,Pix,Entregue
+355,2026-05-17,Cliente Regular 2,Chocolate,Grande (12 fatias),93.3,33.34,1,Dinheiro,Entregue
+356,2026-05-17,Evento Corporativo,Baunilha,Médio (8 fatias),45.89,21.53,1,Dinheiro,Entregue
+357,2026-05-18,Festa Aniversário,Red Velvet,Grande (12 fatias),107.42,47.45,1,Dinheiro,Entregue
+358,2026-05-18,Batizado,Baunilha,Pequeno (6 fatias),32.96,12.61,1,Cartão,Entregue
+359,2026-05-18,Batizado,Morango,Festa (20+ fatias),165.97,69.76,1,Dinheiro,Entregue
+360,2026-05-18,Batizado,Morango,Pequeno (6 fatias),39.75,14.64,1,Pix,Entregue
+361,2026-05-18,Venda Loja,Morango,Médio (8 fatias),61.74,22.49,1,Cartão,Cancelado
+362,2026-05-19,Venda Loja,Pavê,Pequeno (6 fatias),37.64,16.43,1,Dinheiro,Entregue
+363,2026-05-19,Encomenda Cliente,Pavê,Pequeno (6 fatias),39.96,14.45,1,Pix,Cancelado
+364,2026-05-19,Cliente Regular 3,Baunilha,Pequeno (6 fatias),34.78,11.62,1,Cartão,Entregue
+365,2026-05-20,Casamento,Red Velvet,Médio (8 fatias),76.36,29.89,1,Dinheiro,Cancelado
+366,2026-05-21,Venda Loja,Baunilha,Pequeno (6 fatias),30.18,14.15,1,Pix,Cancelado
+367,2026-05-22,Evento Corporativo,Pavê,Festa (20+ fatias),187.27,64.48,1,Cartão,Cancelado
+368,2026-05-24,Cliente Regular 2,Morango,Grande (12 fatias),91.39,38.11,1,Dinheiro,Entregue
+369,2026-05-24,Batizado,Red Velvet,Festa (20+ fatias),195.1,82.36,1,Cartão,Entregue
+370,2026-05-24,Encomenda Cliente,Pavê,Festa (20+ fatias),164.08,64.55,1,Pix,Entregue
+371,2026-05-24,Venda Loja,Brigadeiro,Pequeno (6 fatias),43.4,17.46,1,Dinheiro,Entregue
+372,2026-05-24,Cliente Regular 1,Chocolate,Médio (8 fatias),51.3,24.49,1,Cartão,Cancelado
+373,2026-05-25,Cliente Regular 3,Pavê,Médio (8 fatias),60.15,27.83,1,Pix,Entregue
+374,2026-05-25,Evento Corporativo,Chocolate,Grande (12 fatias),81.12,30.29,1,Cartão,Cancelado
+375,2026-05-26,Casamento,Baunilha,Festa (20+ fatias),140.3,49.78,1,Cartão,Entregue
+376,2026-05-26,Venda Loja,Red Velvet,Médio (8 fatias),73.83,30.76,1,Cartão,Entregue
+377,2026-05-26,Cliente Regular 1,Cenoura,Pequeno (6 fatias),32.15,10.54,1,Dinheiro,Entregue
+378,2026-05-26,Festa Aniversário,Red Velvet,Festa (20+ fatias),177.8,84.75,1,Dinheiro,Cancelado
+379,2026-05-26,Cliente Regular 3,Floresta Negra,Médio (8 fatias),71.22,33.12,1,Pix,Entregue
+380,2026-05-26,Cliente Regular 2,Baunilha,Grande (12 fatias),80.03,35.22,1,Dinheiro,Entregue
+381,2026-05-27,Cliente Regular 2,Chocolate,Festa (20+ fatias),161.31,65.49,1,Pix,Entregue
+382,2026-05-27,Cliente Regular 1,Baunilha,Festa (20+ fatias),136.33,53.08,1,Pix,Cancelado
+383,2026-05-27,Cliente Regular 3,Cenoura,Festa (20+ fatias),132.38,51.91,1,Dinheiro,Cancelado
+384,2026-05-27,Cliente Regular 1,Cenoura,Médio (8 fatias),52.15,16.91,1,Cartão,Entregue
+385,2026-05-27,Cliente Regular 1,Chocolate,Grande (12 fatias),89.4,32.95,1,Cartão,Entregue
+386,2026-05-28,Formatura,Baunilha,Médio (8 fatias),54.83,19.6,1,Dinheiro,Entregue
+387,2026-05-28,Cliente Regular 1,Pavê,Pequeno (6 fatias),43.37,17.59,1,Cartão,Entregue
+388,2026-05-28,Cliente Regular 2,Red Velvet,Festa (20+ fatias),193.07,76.1,1,Cartão,Entregue
+389,2026-05-28,Evento Corporativo,Baunilha,Pequeno (6 fatias),33.04,11.62,1,Pix,Entregue
+390,2026-05-29,Cliente Regular 3,Red Velvet,Festa (20+ fatias),183.09,71.67,1,Dinheiro,Entregue
+391,2026-05-29,Festa Aniversário,Morango,Pequeno (6 fatias),35.0,15.01,1,Pix,Entregue
+392,2026-05-30,Encomenda Cliente,Baunilha,Grande (12 fatias),79.23,31.71,1,Dinheiro,Entregue
+393,2026-05-30,Batizado,Morango,Grande (12 fatias),86.27,41.19,1,Pix,Entregue
+394,2026-05-30,Cliente Regular 3,Baunilha,Médio (8 fatias),48.96,17.74,1,Pix,Entregue
+395,2026-05-30,Evento Corporativo,Morango,Pequeno (6 fatias),40.69,15.41,1,Cartão,Entregue
+396,2026-05-30,Cliente Regular 2,Baunilha,Festa (20+ fatias),148.51,50.96,1,Dinheiro,Entregue
+397,2026-05-30,Encomenda Cliente,Cenoura,Médio (8 fatias),51.11,18.59,1,Cartão,Entregue
+398,2026-05-30,Cliente Regular 1,Pavê,Pequeno (6 fatias),43.98,14.79,1,Cartão,Entregue
+399,2026-05-31,Cliente Regular 3,Morango,Pequeno (6 fatias),35.13,16.88,1,Dinheiro,Entregue
+400,2026-05-31,Casamento,Floresta Negra,Festa (20+ fatias),181.18,83.66,1,Dinheiro,Entregue
+401,2026-06-01,Venda Loja,Cenoura,Médio (8 fatias),45.89,21.04,1,Dinheiro,Cancelado
+402,2026-06-01,Casamento,Cenoura,Grande (12 fatias),73.68,30.38,1,Dinheiro,Entregue
+403,2026-06-01,Festa Aniversário,Pavê,Festa (20+ fatias),177.09,74.57,1,Cartão,Entregue
+404,2026-06-01,Cliente Regular 3,Chocolate,Festa (20+ fatias),149.39,64.22,1,Pix,Cancelado
+405,2026-06-02,Venda Loja,Red Velvet,Festa (20+ fatias),177.83,72.56,1,Dinheiro,Entregue
+406,2026-06-02,Casamento,Pavê,Pequeno (6 fatias),40.24,17.07,1,Dinheiro,Entregue
+407,2026-06-03,Encomenda Cliente,Baunilha,Médio (8 fatias),47.67,21.58,1,Cartão,Entregue
+408,2026-06-03,Cliente Regular 3,Cenoura,Festa (20+ fatias),141.32,58.39,1,Dinheiro,Entregue
+409,2026-06-03,Cliente Regular 3,Cenoura,Grande (12 fatias),81.21,26.46,1,Cartão,Entregue
+410,2026-06-04,Casamento,Morango,Médio (8 fatias),60.51,22.05,1,Dinheiro,Entregue
+411,2026-06-05,Batizado,Chocolate,Médio (8 fatias),51.91,22.15,1,Dinheiro,Entregue
+412,2026-06-05,Cliente Regular 3,Cenoura,Médio (8 fatias),50.08,21.21,1,Pix,Entregue
+413,2026-06-06,Batizado,Chocolate,Médio (8 fatias),57.25,20.03,1,Dinheiro,Cancelado
+414,2026-06-06,Cliente Regular 3,Red Velvet,Pequeno (6 fatias),46.84,18.73,1,Cartão,Entregue
+415,2026-06-07,Cliente Regular 3,Red Velvet,Grande (12 fatias),102.0,40.23,1,Pix,Entregue
+416,2026-06-07,Formatura,Red Velvet,Médio (8 fatias),72.71,31.0,1,Pix,Entregue
+417,2026-06-07,Venda Loja,Morango,Festa (20+ fatias),167.49,60.71,1,Dinheiro,Entregue
+418,2026-06-07,Festa Aniversário,Floresta Negra,Pequeno (6 fatias),51.02,22.11,1,Cartão,Entregue
+419,2026-06-07,Festa Aniversário,Baunilha,Festa (20+ fatias),135.27,50.09,1,Pix,Entregue
+420,2026-06-08,Cliente Regular 3,Morango,Pequeno (6 fatias),37.59,14.31,1,Dinheiro,Entregue
+421,2026-06-08,Cliente Regular 2,Red Velvet,Grande (12 fatias),114.85,39.03,1,Pix,Entregue
+422,2026-06-08,Casamento,Morango,Festa (20+ fatias),172.22,61.62,1,Pix,Entregue
+423,2026-06-09,Festa Aniversário,Brigadeiro,Médio (8 fatias),67.34,29.23,1,Dinheiro,Entregue
+424,2026-06-10,Venda Loja,Chocolate,Grande (12 fatias),92.68,30.38,1,Dinheiro,Entregue
+425,2026-06-10,Formatura,Morango,Pequeno (6 fatias),41.36,17.02,1,Pix,Cancelado
+426,2026-06-10,Evento Corporativo,Brigadeiro,Pequeno (6 fatias),45.72,15.39,1,Pix,Entregue
+427,2026-06-10,Cliente Regular 3,Chocolate,Pequeno (6 fatias),32.94,12.91,1,Cartão,Cancelado
+428,2026-06-11,Venda Loja,Pavê,Grande (12 fatias),99.49,37.27,1,Cartão,Cancelado
+429,2026-06-12,Cliente Regular 1,Brigadeiro,Médio (8 fatias),66.11,26.71,1,Pix,Cancelado
+430,2026-06-12,Cliente Regular 2,Brigadeiro,Médio (8 fatias),61.55,24.96,1,Pix,Entregue
+431,2026-06-12,Venda Loja,Brigadeiro,Pequeno (6 fatias),44.39,16.68,1,Cartão,Entregue
+432,2026-06-13,Festa Aniversário,Baunilha,Festa (20+ fatias),136.39,54.34,1,Dinheiro,Entregue
+433,2026-06-13,Casamento,Chocolate,Grande (12 fatias),84.41,31.67,1,Pix,Cancelado
+434,2026-06-13,Cliente Regular 2,Chocolate,Médio (8 fatias),50.44,21.14,1,Cartão,Entregue
+435,2026-06-14,Evento Corporativo,Cenoura,Pequeno (6 fatias),31.91,11.76,1,Cartão,Entregue
+436,2026-06-16,Venda Loja,Cenoura,Festa (20+ fatias),119.05,57.24,1,Cartão,Entregue
+437,2026-06-16,Casamento,Morango,Pequeno (6 fatias),35.51,17.04,1,Dinheiro,Entregue
+438,2026-06-16,Evento Corporativo,Morango,Pequeno (6 fatias),34.8,15.9,1,Dinheiro,Entregue
+439,2026-06-17,Cliente Regular 2,Pavê,Grande (12 fatias),96.33,42.59,1,Cartão,Entregue
+440,2026-06-18,Cliente Regular 1,Pavê,Festa (20+ fatias),190.32,74.22,1,Cartão,Entregue
+441,2026-06-18,Festa Aniversário,Baunilha,Festa (20+ fatias),130.15,57.23,1,Dinheiro,Entregue
+442,2026-06-18,Formatura,Baunilha,Grande (12 fatias),86.08,35.02,1,Pix,Entregue
+443,2026-06-19,Cliente Regular 1,Brigadeiro,Festa (20+ fatias),168.2,70.25,1,Cartão,Cancelado
+444,2026-06-20,Evento Corporativo,Floresta Negra,Pequeno (6 fatias),53.9,19.16,1,Dinheiro,Entregue
+445,2026-06-20,Cliente Regular 3,Brigadeiro,Grande (12 fatias),94.92,45.33,1,Pix,Entregue
+446,2026-06-20,Cliente Regular 2,Pavê,Festa (20+ fatias),197.01,67.1,1,Pix,Entregue
+447,2026-06-20,Evento Corporativo,Red Velvet,Grande (12 fatias),112.31,39.48,1,Pix,Entregue
+448,2026-06-21,Formatura,Floresta Negra,Festa (20+ fatias),214.69,86.42,1,Cartão,Entregue
+449,2026-06-21,Formatura,Baunilha,Grande (12 fatias),78.45,34.24,1,Cartão,Cancelado
+450,2026-06-21,Encomenda Cliente,Chocolate,Médio (8 fatias),59.13,20.35,1,Dinheiro,Entregue
+451,2026-06-21,Cliente Regular 1,Chocolate,Festa (20+ fatias),162.54,63.07,1,Pix,Entregue
+452,2026-06-22,Cliente Regular 2,Brigadeiro,Festa (20+ fatias),186.52,67.35,1,Pix,Cancelado
+453,2026-06-22,Casamento,Brigadeiro,Médio (8 fatias),69.18,26.18,1,Dinheiro,Entregue
+454,2026-06-22,Cliente Regular 1,Baunilha,Grande (12 fatias),78.19,29.3,1,Cartão,Entregue
+455,2026-06-23,Encomenda Cliente,Cenoura,Médio (8 fatias),45.78,18.77,1,Dinheiro,Entregue
+456,2026-06-23,Festa Aniversário,Brigadeiro,Médio (8 fatias),69.38,23.86,1,Pix,Cancelado
+457,2026-06-23,Evento Corporativo,Pavê,Grande (12 fatias),113.31,45.69,1,Pix,Entregue
+458,2026-06-24,Venda Loja,Cenoura,Festa (20+ fatias),134.61,56.22,1,Pix,Cancelado
+459,2026-06-24,Formatura,Baunilha,Pequeno (6 fatias),35.2,14.29,1,Pix,Cancelado
+460,2026-06-24,Cliente Regular 2,Pavê,Grande (12 fatias),104.62,40.28,1,Pix,Entregue
+461,2026-06-25,Venda Loja,Pavê,Grande (12 fatias),98.46,42.18,1,Dinheiro,Entregue
+462,2026-06-25,Festa Aniversário,Floresta Negra,Grande (12 fatias),125.31,49.86,1,Pix,Entregue
+463,2026-06-25,Evento Corporativo,Floresta Negra,Festa (20+ fatias),209.47,81.66,1,Cartão,Entregue
+464,2026-06-26,Formatura,Red Velvet,Médio (8 fatias),71.94,27.83,1,Cartão,Entregue
+465,2026-06-26,Formatura,Pavê,Médio (8 fatias),60.85,23.38,1,Dinheiro,Entregue
+466,2026-06-26,Cliente Regular 2,Morango,Grande (12 fatias),89.72,35.37,1,Pix,Entregue
+467,2026-06-26,Venda Loja,Red Velvet,Grande (12 fatias),111.88,43.6,1,Dinheiro,Entregue
+468,2026-06-27,Casamento,Chocolate,Pequeno (6 fatias),37.73,14.0,1,Cartão,Entregue
+469,2026-06-27,Cliente Regular 1,Pavê,Festa (20+ fatias),193.35,65.71,1,Dinheiro,Entregue
+470,2026-06-27,Festa Aniversário,Floresta Negra,Festa (20+ fatias),192.66,84.31,1,Dinheiro,Entregue
+471,2026-06-28,Cliente Regular 3,Red Velvet,Médio (8 fatias),71.88,24.53,1,Pix,Entregue
+472,2026-06-28,Casamento,Morango,Médio (8 fatias),63.42,25.68,1,Dinheiro,Cancelado
+473,2026-06-29,Evento Corporativo,Floresta Negra,Festa (20+ fatias),197.16,79.55,1,Dinheiro,Entregue
+474,2026-06-29,Cliente Regular 1,Cenoura,Grande (12 fatias),80.88,31.93,1,Cartão,Entregue
+475,2026-06-29,Encomenda Cliente,Chocolate,Pequeno (6 fatias),33.08,15.32,1,Pix,Entregue
+476,2026-06-29,Formatura,Baunilha,Festa (20+ fatias),142.48,51.34,1,Dinheiro,Entregue
+477,2026-06-29,Formatura,Pavê,Festa (20+ fatias),183.47,69.08,1,Cartão,Entregue
+478,2026-06-29,Cliente Regular 3,Red Velvet,Festa (20+ fatias),199.5,69.63,1,Pix,Entregue
+479,2026-06-30,Festa Aniversário,Cenoura,Médio (8 fatias),45.23,16.91,1,Cartão,Entregue
+480,2026-06-30,Cliente Regular 1,Baunilha,Grande (12 fatias),78.0,33.12,1,Cartão,Cancelado
+481,2026-07-01,Cliente Regular 2,Chocolate,Pequeno (6 fatias),36.07,12.32,1,Cartão,Entregue
+482,2026-07-01,Evento Corporativo,Floresta Negra,Festa (20+ fatias),184.94,75.05,1,Cartão,Entregue
+483,2026-07-02,Venda Loja,Cenoura,Pequeno (6 fatias),29.53,10.8,1,Cartão,Entregue
+484,2026-07-02,Cliente Regular 2,Morango,Festa (20+ fatias),160.37,65.88,1,Pix,Entregue
+485,2026-07-02,Encomenda Cliente,Baunilha,Festa (20+ fatias),143.05,59.89,1,Cartão,Entregue
+486,2026-07-02,Venda Loja,Red Velvet,Festa (20+ fatias),177.09,76.91,1,Dinheiro,Entregue
+487,2026-07-02,Cliente Regular 1,Red Velvet,Médio (8 fatias),63.18,25.12,1,Dinheiro,Cancelado
+488,2026-07-03,Cliente Regular 2,Brigadeiro,Médio (8 fatias),71.8,24.31,1,Cartão,Entregue
+489,2026-07-03,Casamento,Pavê,Médio (8 fatias),71.35,24.67,1,Pix,Entregue
+490,2026-07-04,Cliente Regular 1,Baunilha,Médio (8 fatias),53.52,19.3,1,Cartão,Entregue
+491,2026-07-04,Cliente Regular 2,Floresta Negra,Pequeno (6 fatias),53.51,21.95,1,Dinheiro,Entregue
+492,2026-07-04,Cliente Regular 3,Morango,Grande (12 fatias),102.5,42.32,1,Pix,Entregue
+493,2026-07-06,Festa Aniversário,Red Velvet,Grande (12 fatias),101.5,42.9,1,Pix,Entregue
+494,2026-07-06,Evento Corporativo,Floresta Negra,Festa (20+ fatias),205.95,85.94,1,Dinheiro,Entregue
+495,2026-07-07,Cliente Regular 2,Chocolate,Médio (8 fatias),54.08,22.5,1,Cartão,Entregue
+496,2026-07-07,Cliente Regular 3,Morango,Festa (20+ fatias),163.56,69.8,1,Cartão,Entregue
+497,2026-07-07,Cliente Regular 2,Brigadeiro,Festa (20+ fatias),193.95,70.93,1,Dinheiro,Entregue
+498,2026-07-08,Formatura,Red Velvet,Pequeno (6 fatias),47.41,18.34,1,Cartão,Entregue
+499,2026-07-08,Evento Corporativo,Red Velvet,Pequeno (6 fatias),46.46,16.87,1,Pix,Entregue
+500,2026-07-08,Cliente Regular 1,Morango,Pequeno (6 fatias),39.09,13.9,1,Pix,Entregue
